@@ -1,5 +1,10 @@
 Welcome to the pi3-services wiki!
 
+# Ideas
+
+* TFTP
+* Compare nginx with light-httpd and dropbear
+
 # Links
 
 * [FTP tutorial](https://www.raspberrypi.org/documentation/remote-access/ftp.md)
